@@ -1,6 +1,8 @@
-# 运维日志数据集说明 (`datasets/predict.zip`)
+# 运维日志数据集说明 (`predict.zip`)
 
-本目录包含用于智能运维 Agent 异常识别、问题归因与告警分级评估的真实业务预测与规划流水线运行日志数据集。
+本目录用于存放智能运维 Agent 异常识别、问题归因与告警分级评估所需的真实业务预测与规划流水线运行日志数据集。
+
+> **获取说明**：由于数据集体积较大（压缩包约 49.0 MB，解压后约 626 MB，单文件最大 263 MB），原始压缩包不纳入 Git 版本控制，由团队内部通过其他渠道单独分发。获取后放到本目录解压即可使用。
 
 ## 数据概览
 
@@ -54,12 +56,12 @@ YYYY-MM-DD HH:MM:SS,mmm <module>.py[line:<num>] <LEVEL>: <message>
 - **提示级别示例**：
   - 规则过滤提示：`subsidy_util.py` `WARNING` 删除无法匹配品种名称的规则记录
 
-## 解压与使用
+## 本地放置与解压
 
-在仓库根目录执行：
+从项目维护者处获取压缩包（`predict.zip` 或 `pridict.zip`）放到 `datasets/` 目录后，在仓库根目录执行：
 
 ```bash
 unzip datasets/predict.zip -d datasets/
 ```
 
-解压后将在 `datasets/predict/` 下生成全部 329 份 `.log` 文件。`datasets/predict/` 已配置在 `.gitignore` 中，避免将超大解压日志误提交到 Git 历史。
+解压后将在 `datasets/predict/` 下生成全部 329 份 `.log` 文件。`datasets/*.zip` 与 `datasets/predict/` 均已配置在 `.gitignore` 中，避免将大型数据集误提交到 Git 历史。

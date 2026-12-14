@@ -13,7 +13,8 @@ venv/
 .env
 .env.*
 
-# Unpacked large dataset logs (keep datasets/predict.zip tracked instead)
+# Large dataset archives and unpacked logs (distributed separately)
+datasets/*.zip
 datasets/predict/
 
 # IDE

@@ -46,18 +46,17 @@ flowchart LR
 ├── docs/
 │   └── requirements.md       # 《数据科学智能运维机器人：需求说明》（由需求 PDF 转换）
 └── datasets/
-    ├── README.md             # 日志数据集说明、统计与解压方式
-    └── predict.zip           # 真实业务预测流水线运行日志数据集（329 天，49 MB 压缩包）
+    └── README.md             # 日志数据集说明、统计与本地放置方式（压缩包另行分发）
 ```
 
 ## 数据集使用
 
-本仓库 `datasets/predict.zip` 收录了 `2025-09-09` 至 `2026-11-18` 共 **329 份** 真实预测与规划流水线每日运行日志（压缩包约 49.0 MB，解压后约 626 MB），涵盖特征生成、绩效预测、补贴测算、物价规划等环节及多类真实 `WARNING` / `ERROR` 异常样本。
+本项目配套的预测流水线运行日志数据集（`predict.zip` / `pridict.zip`，压缩包约 49.0 MB，解压后约 626 MB，包含 `2025-09-09` 至 `2026-11-18` 共 **329 份**每日运行日志）体积较大，**不直接托管在 Git 仓库中**，由项目成员通过其他渠道离线分发。
 
-解压命令：
+获取压缩包后，请将其放置于 `datasets/` 目录并解压：
 
 ```bash
 unzip datasets/predict.zip -d datasets/
 ```
 
-> 解压后的 `datasets/predict/` 目录已加入 `.gitignore`（其中 `2025-09-12.log` 单文件达 263 MB，超过 GitHub 单文件 100 MB 限制），请勿直接提交解压后的日志文件。详细统计与日志样例见 [datasets/README.md](./datasets/README.md)。
+> `datasets/*.zip` 与解压后的 `datasets/predict/` 目录均已加入 `.gitignore`（其中 `2025-09-12.log` 单文件达 263 MB，超过 GitHub 单文件 100 MB 限制），请勿直接提交数据集文件。详细统计与日志样例见 [datasets/README.md](./datasets/README.md)。
