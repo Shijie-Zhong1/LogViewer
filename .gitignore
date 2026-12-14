@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+
+# Unpacked large dataset logs (keep datasets/predict.zip tracked instead)
+datasets/predict/
+
+# IDE
+.vscode/
+.idea/
