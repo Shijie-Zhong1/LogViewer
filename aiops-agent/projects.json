@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "id": "predict",
+      "name": "预测与规划",
+      "owner": "待配置",
+      "logs": "../datasets/predict",
+      "data": null,
+      "encoding": "utf-8-sig",
+      "interval_seconds": 300,
+      "enabled": true
+    }
+  ]
+}
