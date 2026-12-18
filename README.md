@@ -1,5 +1,17 @@
 # LogViewer: 数据科学智能运维协同机器人
 
+## DataBot 评审版 · 2026 年 12 月 18 日
+
+**[查看汇报 PDF](DataBot/output/需求落实报告/DataBot原始需求落实与双Agent分析报告.pdf) · [下载 Word](DataBot/output/需求落实报告/DataBot原始需求落实与双Agent分析报告.docx) · [项目介绍](DataBot/项目介绍.md)**
+
+本分支在 [DataBot](DataBot/) 目录提供可本机运行的版本。汇报第 1 页逐项对照七项需求，第 3 至 6 页说明两位 AI 助手如何找问题、核对证据和提出建议，第 9 页列出最大日志的实测结果及待确认的业务问题。
+
+- [两个 Agent 的分析方法](DataBot/docs/双Agent分析原理.md) · [测试结果与复查命令](DataBot/开发进度.md) · [企业接入前需确认的事项](DataBot/开发限制.md)
+- 在仓库根目录运行 `cd DataBot`，再运行 `./start.sh`。依赖和演示日志见[运行说明](DataBot/README.md#启动)。使用外部模型前请确认数据发送范围和调用费用。
+- 代码与 DataBot 提交 `ee681bf` 一致。分支不包含业务日志或凭据。如已按[数据集说明](datasets/README.md)解压日志，可在网页上传单个文件。定时巡检默认项目时，把获准使用的日志副本放入 `DataBot/predict/`。
+
+## 原项目说明
+
 基于多 Agent 协同流程的数据科学智能运维机器人（Monitoring-Feedback Cooperative Robot based on Agent Process），面向多项目定时任务（如 XXL-JOB 调度的特征工程、模型训练、预测与规划流水线），实现**自动日志巡检、异常识别与根因分析、错误现场留存、飞书分级合并告警与原始数据滚动备份**。
 
 > 完整需求说明见：[docs/requirements.md](./docs/requirements.md)
